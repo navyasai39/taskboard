@@ -1,0 +1,60 @@
+.app {
+  text-align: center;
+  padding: 30px;
+}
+
+.board {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.column {
+  width: 300px;
+  min-height: 400px;
+  padding: 20px;
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.column h2 {
+  margin-top: 0;
+}
+.task-input {
+  margin-bottom: 20px;
+}
+
+.task-input input {
+  padding: 10px;
+  width: 250px;
+}
+
+.task-input button {
+  padding: 10px 15px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.task-card {
+  background: white;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 6px;
+}
+.task-card.high {
+  border-left: 5px solid red;
+}
+
+.task-card.medium {
+  border-left: 5px solid orange;
+}
+
+.task-card.low {
+  border-left: 5px solid green;
+}
+
+.task-input select {
+  padding: 10px;
+  margin-left: 10px;
+}
